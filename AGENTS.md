@@ -19,6 +19,23 @@ fast-forward updates. Runs on Windows and Linux via Avalonia.
 Deliberately **not** a full Git client: no commit/push/checkout UI, no merge,
 rebase, reset, stash, conflict resolution, cloning, or history browsing.
 
+## Project facts
+
+**General rules:** when a read-only `control/` checkout is present, read
+`control/rules/coder.md` before planning or coding. The facts below say what those
+rules mean in this project. If you find a fact is wrong, report it. Don't change it
+as part of another task.
+
+| Fact | Here |
+|---|---|
+| Who uses it, and where | One developer, on their own Windows or Linux computer |
+| What grows | The number of tracked repositories, and the folders searched when looking for new ones. No history is kept |
+| Realistic large size | 100 repositories, some of them large |
+| Stays small | Settings and saved state |
+| What the user sees | A desktop window that must stay responsive while Git runs |
+| What must never break | The user's repositories and uncommitted work |
+| CI time target | 5 minutes |
+
 ## Solution layout
 
 ```text
